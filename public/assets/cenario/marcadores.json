@@ -1,0 +1,4979 @@
+{
+  "sistema": "Godot · metros · +Y para cima · yaw em radianos; FOV vertical em graus",
+  "spawn": [
+    0.0,
+    10.268,
+    125.0
+  ],
+  "soleira_arena": [
+    0.0,
+    0.025,
+    22.65
+  ],
+  "soleira": [
+    0.0,
+    0.025,
+    22.65
+  ],
+  "centro_arena": [
+    0,
+    0,
+    0
+  ],
+  "chefe_inicio": {
+    "position": [
+      0.4,
+      0.025,
+      -7.7
+    ],
+    "yaw": -1.73,
+    "direcao": [
+      -0.98735,
+      0.0,
+      -0.15853
+    ]
+  },
+  "pose_inicial_chefe": {
+    "position": [
+      0.4,
+      0.025,
+      -7.7
+    ],
+    "yaw": -1.73,
+    "direcao": [
+      -0.98735,
+      0.0,
+      -0.15853
+    ]
+  },
+  "fogos": [
+    {
+      "nome": "PECA_braseiro_01",
+      "position": [
+        -3.48,
+        1.34139,
+        87.0
+      ],
+      "radius": 7.04,
+      "intensity": 4.58,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_02",
+      "position": [
+        -3.48,
+        1.51122,
+        75.0
+      ],
+      "radius": 8,
+      "intensity": 5.2,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_03",
+      "position": [
+        -3.48,
+        1.34139,
+        61.0
+      ],
+      "radius": 7.04,
+      "intensity": 4.58,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_04",
+      "position": [
+        -3.48,
+        1.51122,
+        47.0
+      ],
+      "radius": 8,
+      "intensity": 5.2,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_05",
+      "position": [
+        -3.48,
+        1.34139,
+        33.0
+      ],
+      "radius": 7.04,
+      "intensity": 4.58,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_06",
+      "position": [
+        -8.87935,
+        1.84632,
+        19.36097
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_07",
+      "position": [
+        -18.1499,
+        1.84632,
+        11.14769
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_08",
+      "position": [
+        -21.17312,
+        1.84632,
+        -2.32142
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_09",
+      "position": [
+        -16.02464,
+        1.84632,
+        -14.03214
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_10",
+      "position": [
+        -6.12328,
+        1.84632,
+        -20.40087
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_11",
+      "position": [
+        -1.72,
+        9.785,
+        121.7
+      ],
+      "radius": 3.68,
+      "intensity": 2.39,
+      "small": true
+    },
+    {
+      "nome": "PECA_braseiro_12",
+      "position": [
+        -1.72,
+        4.824,
+        106.4
+      ],
+      "radius": 3.68,
+      "intensity": 2.39,
+      "small": true
+    },
+    {
+      "nome": "PECA_braseiro_13",
+      "position": [
+        3.48,
+        1.34139,
+        87.0
+      ],
+      "radius": 7.04,
+      "intensity": 4.58,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_14",
+      "position": [
+        3.48,
+        1.51122,
+        75.0
+      ],
+      "radius": 8,
+      "intensity": 5.2,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_15",
+      "position": [
+        3.48,
+        1.34139,
+        61.0
+      ],
+      "radius": 7.04,
+      "intensity": 4.58,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_16",
+      "position": [
+        3.48,
+        1.51122,
+        47.0
+      ],
+      "radius": 8,
+      "intensity": 5.2,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_17",
+      "position": [
+        3.48,
+        1.34139,
+        33.0
+      ],
+      "radius": 7.04,
+      "intensity": 4.58,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_18",
+      "position": [
+        8.87935,
+        1.84632,
+        19.36097
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_19",
+      "position": [
+        18.1499,
+        1.84632,
+        11.14769
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_20",
+      "position": [
+        21.17312,
+        1.84632,
+        -2.32142
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_21",
+      "position": [
+        16.02464,
+        1.84632,
+        -14.03214
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_22",
+      "position": [
+        6.12328,
+        1.84632,
+        -20.40087
+      ],
+      "radius": 10.16,
+      "intensity": 6.6,
+      "small": false
+    },
+    {
+      "nome": "PECA_braseiro_23",
+      "position": [
+        1.72,
+        9.785,
+        121.7
+      ],
+      "radius": 3.68,
+      "intensity": 2.39,
+      "small": true
+    },
+    {
+      "nome": "PECA_braseiro_24",
+      "position": [
+        1.72,
+        4.824,
+        106.4
+      ],
+      "radius": 3.68,
+      "intensity": 2.39,
+      "small": true
+    }
+  ],
+  "luzes": [
+    {
+      "position": [
+        -9.0,
+        56.0,
+        74.0
+      ],
+      "target": [
+        4.0,
+        0.0,
+        63.0
+      ],
+      "color": "#b3c5dd",
+      "range": 85,
+      "angle": 29,
+      "energy": 2.85,
+      "shadow": false
+    },
+    {
+      "position": [
+        13.0,
+        55.0,
+        36.0
+      ],
+      "target": [
+        -5.0,
+        1.0,
+        24.0
+      ],
+      "color": "#a9bfd2",
+      "range": 82,
+      "angle": 23,
+      "energy": 3.0,
+      "shadow": false
+    },
+    {
+      "position": [
+        -12.0,
+        55.0,
+        -15.0
+      ],
+      "target": [
+        8.0,
+        1.0,
+        3.0
+      ],
+      "color": "#bacddd",
+      "range": 82,
+      "angle": 28,
+      "energy": 3.4,
+      "shadow": false
+    },
+    {
+      "position": [
+        12.0,
+        48.0,
+        -35.0
+      ],
+      "target": [
+        0.0,
+        23.0,
+        -51.0
+      ],
+      "color": "#c7beb5",
+      "range": 70,
+      "angle": 32,
+      "energy": 4.0,
+      "shadow": false
+    }
+  ],
+  "pecas": [
+    {
+      "nome": "idolo",
+      "asset": "idolo",
+      "encaixe": "PECA_idolo_01",
+      "position": [
+        0.0,
+        2.24,
+        -52.4
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "portal",
+      "asset": "portal",
+      "encaixe": "PECA_portal_01",
+      "position": [
+        0.0,
+        -0.005,
+        93.65
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_01",
+      "position": [
+        -3.48,
+        0.096,
+        87.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_02",
+      "position": [
+        -3.48,
+        0.096,
+        75.0
+      ],
+      "yaw": 0.38,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_03",
+      "position": [
+        -3.48,
+        0.096,
+        61.0
+      ],
+      "yaw": 0.76,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_04",
+      "position": [
+        -3.48,
+        0.096,
+        47.0
+      ],
+      "yaw": 1.14,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_05",
+      "position": [
+        -3.48,
+        0.096,
+        33.0
+      ],
+      "yaw": 1.52,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "adorador_b",
+      "asset": "adorador_b",
+      "encaixe": "PECA_adorador_b_01",
+      "position": [
+        -4.99882,
+        0.61,
+        80.9857
+      ],
+      "yaw": 1.12,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_01",
+      "position": [
+        -3.98,
+        0.47,
+        82.58
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_01",
+      "position": [
+        -6.48,
+        0.47,
+        82.16
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_01",
+      "position": [
+        -5.00169,
+        0.61,
+        67.99703
+      ],
+      "yaw": 1.12,
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_02",
+      "position": [
+        -3.98,
+        0.47,
+        69.58
+      ],
+      "yaw": 0.54,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "adorador_b",
+      "asset": "adorador_b",
+      "encaixe": "PECA_adorador_b_02",
+      "position": [
+        -4.99877,
+        0.61,
+        54.9851
+      ],
+      "yaw": 1.12,
+      "scale": [
+        1.042355,
+        1.042355,
+        1.042355
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_03",
+      "position": [
+        -3.98,
+        0.47,
+        56.58
+      ],
+      "yaw": 1.08,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_02",
+      "position": [
+        -6.48,
+        0.47,
+        56.16
+      ],
+      "yaw": -2.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_02",
+      "position": [
+        -5.00161,
+        0.61,
+        41.99717
+      ],
+      "yaw": 1.12,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_04",
+      "position": [
+        -3.98,
+        0.47,
+        43.58
+      ],
+      "yaw": 1.62,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "estatua_construtor",
+      "asset": "estatua_construtor",
+      "encaixe": "PECA_estatua_construtor_01",
+      "position": [
+        -2.95185,
+        0.61,
+        27.97866
+      ],
+      "yaw": -0.54,
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_05",
+      "position": [
+        -1.96,
+        0.47,
+        29.58
+      ],
+      "yaw": 2.16,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_03",
+      "position": [
+        -4.46,
+        0.47,
+        29.16
+      ],
+      "yaw": -4.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_01",
+      "position": [
+        -3.94,
+        0.14,
+        84.0
+      ],
+      "yaw": -0.33,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_02",
+      "position": [
+        -3.94,
+        0.14,
+        58.3
+      ],
+      "yaw": -0.33,
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_03",
+      "position": [
+        -3.94,
+        0.14,
+        36.7
+      ],
+      "yaw": -0.33,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_01",
+      "position": [
+        -15.2,
+        39.79,
+        86.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_01",
+      "position": [
+        -12.30965,
+        5.35,
+        86.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_01",
+      "position": [
+        -11.29805,
+        7.1,
+        87.4445
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_01",
+      "position": [
+        -25.55463,
+        -1.06961,
+        94.2
+      ],
+      "yaw": 5.332306,
+      "scale": [
+        0.517972,
+        0.238,
+        0.510003
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_01",
+      "position": [
+        -27.17099,
+        -0.88978,
+        82.3
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        0.645062,
+        0.645062,
+        0.645062
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_01",
+      "position": [
+        -27.05,
+        -0.94,
+        86.9
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_02",
+      "position": [
+        -15.2,
+        39.79,
+        65.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_02",
+      "position": [
+        -12.30965,
+        5.35,
+        65.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_02",
+      "position": [
+        -22.5213,
+        -1.08,
+        73.2
+      ],
+      "yaw": -0.586163,
+      "scale": [
+        0.620215,
+        0.367913,
+        0.686638
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_02",
+      "position": [
+        -25.16096,
+        -0.98,
+        61.3
+      ],
+      "yaw": 1.848088,
+      "scale": [
+        0.585745,
+        0.585745,
+        0.585745
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_03",
+      "position": [
+        -15.2,
+        39.79,
+        44.0
+      ],
+      "yaw": 3.141593,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_03",
+      "position": [
+        -12.30965,
+        5.35,
+        44.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_02",
+      "position": [
+        -11.30081,
+        7.8,
+        45.44422
+      ],
+      "yaw": 0.48,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_03",
+      "position": [
+        -21.14922,
+        -0.84847,
+        49.8
+      ],
+      "yaw": 5.761423,
+      "scale": [
+        0.897848,
+        0.528317,
+        1.002746
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_03",
+      "position": [
+        -24.62487,
+        -0.95558,
+        40.3
+      ],
+      "yaw": 1.493845,
+      "scale": [
+        0.967751,
+        0.967751,
+        0.967751
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_02",
+      "position": [
+        -27.05,
+        0.14412,
+        47.3
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_04",
+      "position": [
+        -20.1,
+        39.79,
+        23.0
+      ],
+      "yaw": 4.712389,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_04",
+      "position": [
+        -17.20965,
+        5.35,
+        23.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_04",
+      "position": [
+        -24.76465,
+        -0.96717,
+        28.8
+      ],
+      "yaw": 4.604032,
+      "scale": [
+        0.650368,
+        0.349521,
+        0.644051
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_04",
+      "position": [
+        -26.63921,
+        -0.86407,
+        19.3
+      ],
+      "yaw": 1.314859,
+      "scale": [
+        0.511948,
+        0.511948,
+        0.511948
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_05",
+      "position": [
+        -28.8,
+        39.79,
+        2.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_05",
+      "position": [
+        -25.90965,
+        5.35,
+        2.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_03",
+      "position": [
+        -24.90339,
+        8.5,
+        3.44524
+      ],
+      "yaw": 0.96,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_05",
+      "position": [
+        -26.22248,
+        3.70688,
+        12.9
+      ],
+      "yaw": 0.133504,
+      "scale": [
+        0.917186,
+        0.487829,
+        0.935284
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_05",
+      "position": [
+        -26.13169,
+        0.21415,
+        -1.7
+      ],
+      "yaw": 1.718772,
+      "scale": [
+        0.912706,
+        0.912706,
+        0.912706
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_03",
+      "position": [
+        -25.15,
+        -0.94,
+        5.3
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_06",
+      "position": [
+        -23.8,
+        39.79,
+        -19.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_06",
+      "position": [
+        -20.90965,
+        5.35,
+        -19.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_06",
+      "position": [
+        -25.82547,
+        2.88674,
+        -13.2
+      ],
+      "yaw": 4.033359,
+      "scale": [
+        0.772551,
+        0.412958,
+        0.852815
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_06",
+      "position": [
+        -26.75983,
+        -0.83138,
+        -22.7
+      ],
+      "yaw": 1.785669,
+      "scale": [
+        0.770593,
+        0.770593,
+        0.770593
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_07",
+      "position": [
+        -15.2,
+        39.79,
+        -40.0
+      ],
+      "yaw": 3.141593,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_07",
+      "position": [
+        -12.30965,
+        5.35,
+        -40.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_04",
+      "position": [
+        -11.3052,
+        9.2,
+        -38.55265
+      ],
+      "yaw": 1.44,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_07",
+      "position": [
+        -21.64761,
+        -1.08,
+        -34.2
+      ],
+      "yaw": 4.651267,
+      "scale": [
+        0.948534,
+        0.543953,
+        1.014023
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_07",
+      "position": [
+        -24.34848,
+        -0.82964,
+        -43.7
+      ],
+      "yaw": 1.363192,
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_04",
+      "position": [
+        -28.6,
+        0.63727,
+        -46.8
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_06",
+      "position": [
+        -8.87935,
+        0.049,
+        19.36097
+      ],
+      "yaw": -0.43,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_07",
+      "position": [
+        -18.1499,
+        0.049,
+        11.14769
+      ],
+      "yaw": -1.02,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_06",
+      "position": [
+        -20.1199,
+        0.068,
+        10.56769
+      ],
+      "yaw": 1.02,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_08",
+      "position": [
+        -21.17312,
+        0.049,
+        -2.32142
+      ],
+      "yaw": -1.68,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_09",
+      "position": [
+        -16.02464,
+        0.049,
+        -14.03214
+      ],
+      "yaw": -2.29,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_07",
+      "position": [
+        -17.99464,
+        0.068,
+        -14.61214
+      ],
+      "yaw": 2.29,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_10",
+      "position": [
+        -6.12328,
+        0.049,
+        -20.40087
+      ],
+      "yaw": -2.85,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_11",
+      "position": [
+        -1.72,
+        9.134,
+        121.7
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.3128,
+        0.3128,
+        0.3128
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_12",
+      "position": [
+        -1.72,
+        4.173,
+        106.4
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.3128,
+        0.3128,
+        0.3128
+      ]
+    },
+    {
+      "nome": "altar",
+      "asset": "altar",
+      "encaixe": "PECA_altar_01",
+      "position": [
+        -5.0,
+        2.24,
+        -36.80599
+      ],
+      "yaw": -0.21,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_13",
+      "position": [
+        3.48,
+        0.096,
+        87.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_14",
+      "position": [
+        3.48,
+        0.096,
+        75.0
+      ],
+      "yaw": 0.38,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_15",
+      "position": [
+        3.48,
+        0.096,
+        61.0
+      ],
+      "yaw": 0.76,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_16",
+      "position": [
+        3.48,
+        0.096,
+        47.0
+      ],
+      "yaw": 1.14,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_17",
+      "position": [
+        3.48,
+        0.096,
+        33.0
+      ],
+      "yaw": 1.52,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_03",
+      "position": [
+        5.00322,
+        0.61,
+        81.00049
+      ],
+      "yaw": -1.12,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_08",
+      "position": [
+        3.98,
+        0.47,
+        82.58
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_04",
+      "position": [
+        6.48,
+        0.47,
+        82.16
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "adorador_b",
+      "asset": "adorador_b",
+      "encaixe": "PECA_adorador_b_03",
+      "position": [
+        5.01093,
+        0.61,
+        68.01021
+      ],
+      "yaw": -1.12,
+      "scale": [
+        1.042355,
+        1.042355,
+        1.042355
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_09",
+      "position": [
+        3.98,
+        0.47,
+        69.58
+      ],
+      "yaw": 0.54,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_04",
+      "position": [
+        5.00354,
+        0.61,
+        55.00054
+      ],
+      "yaw": -1.12,
+      "scale": [
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_10",
+      "position": [
+        3.98,
+        0.47,
+        56.58
+      ],
+      "yaw": 1.08,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_05",
+      "position": [
+        6.48,
+        0.47,
+        56.16
+      ],
+      "yaw": 2.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "adorador_b",
+      "asset": "adorador_b",
+      "encaixe": "PECA_adorador_b_04",
+      "position": [
+        5.01048,
+        0.61,
+        42.00979
+      ],
+      "yaw": -1.12,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_11",
+      "position": [
+        3.98,
+        0.47,
+        43.58
+      ],
+      "yaw": 1.62,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_05",
+      "position": [
+        5.00021,
+        0.61,
+        27.99659
+      ],
+      "yaw": 0.54,
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_12",
+      "position": [
+        3.98,
+        0.47,
+        29.58
+      ],
+      "yaw": 2.16,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_06",
+      "position": [
+        6.48,
+        0.47,
+        29.16
+      ],
+      "yaw": 4.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_04",
+      "position": [
+        3.94,
+        0.14,
+        84.0
+      ],
+      "yaw": 0.33,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_05",
+      "position": [
+        3.94,
+        0.14,
+        58.3
+      ],
+      "yaw": 0.33,
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_06",
+      "position": [
+        3.94,
+        0.14,
+        36.7
+      ],
+      "yaw": 0.33,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_08",
+      "position": [
+        15.2,
+        39.79,
+        86.0
+      ],
+      "yaw": 4.712389,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_08",
+      "position": [
+        12.30965,
+        5.35,
+        86.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_05",
+      "position": [
+        11.30195,
+        7.1,
+        87.4445
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_08",
+      "position": [
+        22.1979,
+        -1.08,
+        91.8
+      ],
+      "yaw": 3.956261,
+      "scale": [
+        0.575835,
+        0.305589,
+        0.611221
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_08",
+      "position": [
+        24.93814,
+        -0.90709,
+        82.3
+      ],
+      "yaw": 1.413536,
+      "scale": [
+        0.830958,
+        0.830958,
+        0.830958
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_05",
+      "position": [
+        27.05,
+        -0.16359,
+        94.6
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_09",
+      "position": [
+        15.2,
+        39.79,
+        65.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_09",
+      "position": [
+        12.30965,
+        5.35,
+        65.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_09",
+      "position": [
+        22.4341,
+        -1.08,
+        70.8
+      ],
+      "yaw": 4.000766,
+      "scale": [
+        0.81904,
+        0.305386,
+        0.882329
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_09",
+      "position": [
+        24.73275,
+        -0.98,
+        61.3
+      ],
+      "yaw": 1.822042,
+      "scale": [
+        0.704459,
+        0.704459,
+        0.704459
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_10",
+      "position": [
+        15.2,
+        39.79,
+        44.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_10",
+      "position": [
+        12.30965,
+        5.35,
+        44.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_06",
+      "position": [
+        11.29919,
+        7.8,
+        45.44422
+      ],
+      "yaw": 0.48,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_10",
+      "position": [
+        23.14437,
+        -0.53547,
+        52.2
+      ],
+      "yaw": 4.524598,
+      "scale": [
+        0.821579,
+        0.591499,
+        0.887291
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_10",
+      "position": [
+        24.48559,
+        -0.78179,
+        40.3
+      ],
+      "yaw": 1.658333,
+      "scale": [
+        1.014499,
+        1.014499,
+        1.014499
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_06",
+      "position": [
+        28.6,
+        0.2189,
+        39.8
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_11",
+      "position": [
+        20.1,
+        39.79,
+        23.0
+      ],
+      "yaw": 3.141593,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_11",
+      "position": [
+        17.20965,
+        5.35,
+        23.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_11",
+      "position": [
+        22.38508,
+        -1.08,
+        28.8
+      ],
+      "yaw": 1.837734,
+      "scale": [
+        0.714692,
+        0.274987,
+        0.687054
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_11",
+      "position": [
+        25.09352,
+        -0.85557,
+        19.3
+      ],
+      "yaw": 1.295258,
+      "scale": [
+        0.734446,
+        0.734446,
+        0.734446
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_12",
+      "position": [
+        28.8,
+        39.79,
+        2.0
+      ],
+      "yaw": 4.712389,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_12",
+      "position": [
+        25.90965,
+        5.35,
+        2.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_07",
+      "position": [
+        24.89661,
+        8.5,
+        3.44524
+      ],
+      "yaw": 0.96,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_12",
+      "position": [
+        26.28513,
+        -0.04025,
+        12.9
+      ],
+      "yaw": 1.808862,
+      "scale": [
+        0.603149,
+        0.231217,
+        0.636843
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_12",
+      "position": [
+        25.13515,
+        -0.79274,
+        -1.7
+      ],
+      "yaw": 1.559724,
+      "scale": [
+        0.535235,
+        0.535235,
+        0.535235
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_07",
+      "position": [
+        25.15,
+        -0.94,
+        5.3
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_13",
+      "position": [
+        23.8,
+        39.79,
+        -19.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_13",
+      "position": [
+        20.90965,
+        5.35,
+        -19.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_13",
+      "position": [
+        26.88642,
+        0.03574,
+        -13.2
+      ],
+      "yaw": 3.241766,
+      "scale": [
+        0.648869,
+        0.296341,
+        0.763154
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_13",
+      "position": [
+        24.54913,
+        -0.94902,
+        -22.7
+      ],
+      "yaw": 1.849407,
+      "scale": [
+        0.579944,
+        0.579944,
+        0.579944
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_14",
+      "position": [
+        15.2,
+        39.79,
+        -40.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_14",
+      "position": [
+        12.30965,
+        5.35,
+        -40.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_08",
+      "position": [
+        11.2948,
+        9.2,
+        -38.55265
+      ],
+      "yaw": 1.44,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_14",
+      "position": [
+        24.54424,
+        0.20847,
+        -34.2
+      ],
+      "yaw": 4.950334,
+      "scale": [
+        0.870978,
+        0.533801,
+        1.038964
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_14",
+      "position": [
+        23.64293,
+        -0.79943,
+        -43.7
+      ],
+      "yaw": 1.504552,
+      "scale": [
+        0.933336,
+        0.933336,
+        0.933336
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_08",
+      "position": [
+        31.3,
+        0.66135,
+        -31.4
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_18",
+      "position": [
+        8.87935,
+        0.049,
+        19.36097
+      ],
+      "yaw": 0.43,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_19",
+      "position": [
+        18.1499,
+        0.049,
+        11.14769
+      ],
+      "yaw": 1.02,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_13",
+      "position": [
+        20.1199,
+        0.068,
+        10.56769
+      ],
+      "yaw": 1.02,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_20",
+      "position": [
+        21.17312,
+        0.049,
+        -2.32142
+      ],
+      "yaw": 1.68,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_21",
+      "position": [
+        16.02464,
+        0.049,
+        -14.03214
+      ],
+      "yaw": 2.29,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_14",
+      "position": [
+        17.99464,
+        0.068,
+        -14.61214
+      ],
+      "yaw": 2.29,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_22",
+      "position": [
+        6.12328,
+        0.049,
+        -20.40087
+      ],
+      "yaw": 2.85,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_23",
+      "position": [
+        1.72,
+        9.134,
+        121.7
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.3128,
+        0.3128,
+        0.3128
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_24",
+      "position": [
+        1.72,
+        4.173,
+        106.4
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.3128,
+        0.3128,
+        0.3128
+      ]
+    },
+    {
+      "nome": "altar",
+      "asset": "altar",
+      "encaixe": "PECA_altar_02",
+      "position": [
+        5.0,
+        2.24,
+        -36.80599
+      ],
+      "yaw": 0.21,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "props": [
+    {
+      "nome": "idolo",
+      "asset": "idolo",
+      "encaixe": "PECA_idolo_01",
+      "position": [
+        0.0,
+        2.24,
+        -52.4
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "portal",
+      "asset": "portal",
+      "encaixe": "PECA_portal_01",
+      "position": [
+        0.0,
+        -0.005,
+        93.65
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_01",
+      "position": [
+        -3.48,
+        0.096,
+        87.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_02",
+      "position": [
+        -3.48,
+        0.096,
+        75.0
+      ],
+      "yaw": 0.38,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_03",
+      "position": [
+        -3.48,
+        0.096,
+        61.0
+      ],
+      "yaw": 0.76,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_04",
+      "position": [
+        -3.48,
+        0.096,
+        47.0
+      ],
+      "yaw": 1.14,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_05",
+      "position": [
+        -3.48,
+        0.096,
+        33.0
+      ],
+      "yaw": 1.52,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "adorador_b",
+      "asset": "adorador_b",
+      "encaixe": "PECA_adorador_b_01",
+      "position": [
+        -4.99882,
+        0.61,
+        80.9857
+      ],
+      "yaw": 1.12,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_01",
+      "position": [
+        -3.98,
+        0.47,
+        82.58
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_01",
+      "position": [
+        -6.48,
+        0.47,
+        82.16
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_01",
+      "position": [
+        -5.00169,
+        0.61,
+        67.99703
+      ],
+      "yaw": 1.12,
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_02",
+      "position": [
+        -3.98,
+        0.47,
+        69.58
+      ],
+      "yaw": 0.54,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "adorador_b",
+      "asset": "adorador_b",
+      "encaixe": "PECA_adorador_b_02",
+      "position": [
+        -4.99877,
+        0.61,
+        54.9851
+      ],
+      "yaw": 1.12,
+      "scale": [
+        1.042355,
+        1.042355,
+        1.042355
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_03",
+      "position": [
+        -3.98,
+        0.47,
+        56.58
+      ],
+      "yaw": 1.08,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_02",
+      "position": [
+        -6.48,
+        0.47,
+        56.16
+      ],
+      "yaw": -2.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_02",
+      "position": [
+        -5.00161,
+        0.61,
+        41.99717
+      ],
+      "yaw": 1.12,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_04",
+      "position": [
+        -3.98,
+        0.47,
+        43.58
+      ],
+      "yaw": 1.62,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "estatua_construtor",
+      "asset": "estatua_construtor",
+      "encaixe": "PECA_estatua_construtor_01",
+      "position": [
+        -2.95185,
+        0.61,
+        27.97866
+      ],
+      "yaw": -0.54,
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_05",
+      "position": [
+        -1.96,
+        0.47,
+        29.58
+      ],
+      "yaw": 2.16,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_03",
+      "position": [
+        -4.46,
+        0.47,
+        29.16
+      ],
+      "yaw": -4.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_01",
+      "position": [
+        -3.94,
+        0.14,
+        84.0
+      ],
+      "yaw": -0.33,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_02",
+      "position": [
+        -3.94,
+        0.14,
+        58.3
+      ],
+      "yaw": -0.33,
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_03",
+      "position": [
+        -3.94,
+        0.14,
+        36.7
+      ],
+      "yaw": -0.33,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_01",
+      "position": [
+        -15.2,
+        39.79,
+        86.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_01",
+      "position": [
+        -12.30965,
+        5.35,
+        86.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_01",
+      "position": [
+        -11.29805,
+        7.1,
+        87.4445
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_01",
+      "position": [
+        -25.55463,
+        -1.06961,
+        94.2
+      ],
+      "yaw": 5.332306,
+      "scale": [
+        0.517972,
+        0.238,
+        0.510003
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_01",
+      "position": [
+        -27.17099,
+        -0.88978,
+        82.3
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        0.645062,
+        0.645062,
+        0.645062
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_01",
+      "position": [
+        -27.05,
+        -0.94,
+        86.9
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_02",
+      "position": [
+        -15.2,
+        39.79,
+        65.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_02",
+      "position": [
+        -12.30965,
+        5.35,
+        65.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_02",
+      "position": [
+        -22.5213,
+        -1.08,
+        73.2
+      ],
+      "yaw": -0.586163,
+      "scale": [
+        0.620215,
+        0.367913,
+        0.686638
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_02",
+      "position": [
+        -25.16096,
+        -0.98,
+        61.3
+      ],
+      "yaw": 1.848088,
+      "scale": [
+        0.585745,
+        0.585745,
+        0.585745
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_03",
+      "position": [
+        -15.2,
+        39.79,
+        44.0
+      ],
+      "yaw": 3.141593,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_03",
+      "position": [
+        -12.30965,
+        5.35,
+        44.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_02",
+      "position": [
+        -11.30081,
+        7.8,
+        45.44422
+      ],
+      "yaw": 0.48,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_03",
+      "position": [
+        -21.14922,
+        -0.84847,
+        49.8
+      ],
+      "yaw": 5.761423,
+      "scale": [
+        0.897848,
+        0.528317,
+        1.002746
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_03",
+      "position": [
+        -24.62487,
+        -0.95558,
+        40.3
+      ],
+      "yaw": 1.493845,
+      "scale": [
+        0.967751,
+        0.967751,
+        0.967751
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_02",
+      "position": [
+        -27.05,
+        0.14412,
+        47.3
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_04",
+      "position": [
+        -20.1,
+        39.79,
+        23.0
+      ],
+      "yaw": 4.712389,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_04",
+      "position": [
+        -17.20965,
+        5.35,
+        23.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_04",
+      "position": [
+        -24.76465,
+        -0.96717,
+        28.8
+      ],
+      "yaw": 4.604032,
+      "scale": [
+        0.650368,
+        0.349521,
+        0.644051
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_04",
+      "position": [
+        -26.63921,
+        -0.86407,
+        19.3
+      ],
+      "yaw": 1.314859,
+      "scale": [
+        0.511948,
+        0.511948,
+        0.511948
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_05",
+      "position": [
+        -28.8,
+        39.79,
+        2.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_05",
+      "position": [
+        -25.90965,
+        5.35,
+        2.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_03",
+      "position": [
+        -24.90339,
+        8.5,
+        3.44524
+      ],
+      "yaw": 0.96,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_05",
+      "position": [
+        -26.22248,
+        3.70688,
+        12.9
+      ],
+      "yaw": 0.133504,
+      "scale": [
+        0.917186,
+        0.487829,
+        0.935284
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_05",
+      "position": [
+        -26.13169,
+        0.21415,
+        -1.7
+      ],
+      "yaw": 1.718772,
+      "scale": [
+        0.912706,
+        0.912706,
+        0.912706
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_03",
+      "position": [
+        -25.15,
+        -0.94,
+        5.3
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_06",
+      "position": [
+        -23.8,
+        39.79,
+        -19.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_06",
+      "position": [
+        -20.90965,
+        5.35,
+        -19.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_06",
+      "position": [
+        -25.82547,
+        2.88674,
+        -13.2
+      ],
+      "yaw": 4.033359,
+      "scale": [
+        0.772551,
+        0.412958,
+        0.852815
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_06",
+      "position": [
+        -26.75983,
+        -0.83138,
+        -22.7
+      ],
+      "yaw": 1.785669,
+      "scale": [
+        0.770593,
+        0.770593,
+        0.770593
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_07",
+      "position": [
+        -15.2,
+        39.79,
+        -40.0
+      ],
+      "yaw": 3.141593,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_07",
+      "position": [
+        -12.30965,
+        5.35,
+        -40.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_04",
+      "position": [
+        -11.3052,
+        9.2,
+        -38.55265
+      ],
+      "yaw": 1.44,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_07",
+      "position": [
+        -21.64761,
+        -1.08,
+        -34.2
+      ],
+      "yaw": 4.651267,
+      "scale": [
+        0.948534,
+        0.543953,
+        1.014023
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_07",
+      "position": [
+        -24.34848,
+        -0.82964,
+        -43.7
+      ],
+      "yaw": 1.363192,
+      "scale": [
+        1.02,
+        1.02,
+        1.02
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_04",
+      "position": [
+        -28.6,
+        0.63727,
+        -46.8
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_06",
+      "position": [
+        -8.87935,
+        0.049,
+        19.36097
+      ],
+      "yaw": -0.43,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_07",
+      "position": [
+        -18.1499,
+        0.049,
+        11.14769
+      ],
+      "yaw": -1.02,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_06",
+      "position": [
+        -20.1199,
+        0.068,
+        10.56769
+      ],
+      "yaw": 1.02,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_08",
+      "position": [
+        -21.17312,
+        0.049,
+        -2.32142
+      ],
+      "yaw": -1.68,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_09",
+      "position": [
+        -16.02464,
+        0.049,
+        -14.03214
+      ],
+      "yaw": -2.29,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_07",
+      "position": [
+        -17.99464,
+        0.068,
+        -14.61214
+      ],
+      "yaw": 2.29,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_10",
+      "position": [
+        -6.12328,
+        0.049,
+        -20.40087
+      ],
+      "yaw": -2.85,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_11",
+      "position": [
+        -1.72,
+        9.134,
+        121.7
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.3128,
+        0.3128,
+        0.3128
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_12",
+      "position": [
+        -1.72,
+        4.173,
+        106.4
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.3128,
+        0.3128,
+        0.3128
+      ]
+    },
+    {
+      "nome": "altar",
+      "asset": "altar",
+      "encaixe": "PECA_altar_01",
+      "position": [
+        -5.0,
+        2.24,
+        -36.80599
+      ],
+      "yaw": -0.21,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_13",
+      "position": [
+        3.48,
+        0.096,
+        87.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_14",
+      "position": [
+        3.48,
+        0.096,
+        75.0
+      ],
+      "yaw": 0.38,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_15",
+      "position": [
+        3.48,
+        0.096,
+        61.0
+      ],
+      "yaw": 0.76,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_16",
+      "position": [
+        3.48,
+        0.096,
+        47.0
+      ],
+      "yaw": 1.14,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_17",
+      "position": [
+        3.48,
+        0.096,
+        33.0
+      ],
+      "yaw": 1.52,
+      "scale": [
+        0.5984,
+        0.5984,
+        0.5984
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_03",
+      "position": [
+        5.00322,
+        0.61,
+        81.00049
+      ],
+      "yaw": -1.12,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_08",
+      "position": [
+        3.98,
+        0.47,
+        82.58
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_04",
+      "position": [
+        6.48,
+        0.47,
+        82.16
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "adorador_b",
+      "asset": "adorador_b",
+      "encaixe": "PECA_adorador_b_03",
+      "position": [
+        5.01093,
+        0.61,
+        68.01021
+      ],
+      "yaw": -1.12,
+      "scale": [
+        1.042355,
+        1.042355,
+        1.042355
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_09",
+      "position": [
+        3.98,
+        0.47,
+        69.58
+      ],
+      "yaw": 0.54,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_04",
+      "position": [
+        5.00354,
+        0.61,
+        55.00054
+      ],
+      "yaw": -1.12,
+      "scale": [
+        1.1,
+        1.1,
+        1.1
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_10",
+      "position": [
+        3.98,
+        0.47,
+        56.58
+      ],
+      "yaw": 1.08,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_05",
+      "position": [
+        6.48,
+        0.47,
+        56.16
+      ],
+      "yaw": 2.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "adorador_b",
+      "asset": "adorador_b",
+      "encaixe": "PECA_adorador_b_04",
+      "position": [
+        5.01048,
+        0.61,
+        42.00979
+      ],
+      "yaw": -1.12,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_11",
+      "position": [
+        3.98,
+        0.47,
+        43.58
+      ],
+      "yaw": 1.62,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "adorador_a",
+      "asset": "adorador_a",
+      "encaixe": "PECA_adorador_a_05",
+      "position": [
+        5.00021,
+        0.61,
+        27.99659
+      ],
+      "yaw": 0.54,
+      "scale": [
+        1.05,
+        1.05,
+        1.05
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_12",
+      "position": [
+        3.98,
+        0.47,
+        29.58
+      ],
+      "yaw": 2.16,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "urnas",
+      "asset": "urnas",
+      "encaixe": "PECA_urnas_06",
+      "position": [
+        6.48,
+        0.47,
+        29.16
+      ],
+      "yaw": 4.0,
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_04",
+      "position": [
+        3.94,
+        0.14,
+        84.0
+      ],
+      "yaw": 0.33,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_05",
+      "position": [
+        3.94,
+        0.14,
+        58.3
+      ],
+      "yaw": 0.33,
+      "scale": [
+        0.93,
+        0.93,
+        0.93
+      ]
+    },
+    {
+      "nome": "estandarte",
+      "asset": "estandarte",
+      "encaixe": "PECA_estandarte_06",
+      "position": [
+        3.94,
+        0.14,
+        36.7
+      ],
+      "yaw": 0.33,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_08",
+      "position": [
+        15.2,
+        39.79,
+        86.0
+      ],
+      "yaw": 4.712389,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_08",
+      "position": [
+        12.30965,
+        5.35,
+        86.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_05",
+      "position": [
+        11.30195,
+        7.1,
+        87.4445
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_08",
+      "position": [
+        22.1979,
+        -1.08,
+        91.8
+      ],
+      "yaw": 3.956261,
+      "scale": [
+        0.575835,
+        0.305589,
+        0.611221
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_08",
+      "position": [
+        24.93814,
+        -0.90709,
+        82.3
+      ],
+      "yaw": 1.413536,
+      "scale": [
+        0.830958,
+        0.830958,
+        0.830958
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_05",
+      "position": [
+        27.05,
+        -0.16359,
+        94.6
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_09",
+      "position": [
+        15.2,
+        39.79,
+        65.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_09",
+      "position": [
+        12.30965,
+        5.35,
+        65.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_09",
+      "position": [
+        22.4341,
+        -1.08,
+        70.8
+      ],
+      "yaw": 4.000766,
+      "scale": [
+        0.81904,
+        0.305386,
+        0.882329
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_09",
+      "position": [
+        24.73275,
+        -0.98,
+        61.3
+      ],
+      "yaw": 1.822042,
+      "scale": [
+        0.704459,
+        0.704459,
+        0.704459
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_10",
+      "position": [
+        15.2,
+        39.79,
+        44.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_10",
+      "position": [
+        12.30965,
+        5.35,
+        44.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_06",
+      "position": [
+        11.29919,
+        7.8,
+        45.44422
+      ],
+      "yaw": 0.48,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_10",
+      "position": [
+        23.14437,
+        -0.53547,
+        52.2
+      ],
+      "yaw": 4.524598,
+      "scale": [
+        0.821579,
+        0.591499,
+        0.887291
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_10",
+      "position": [
+        24.48559,
+        -0.78179,
+        40.3
+      ],
+      "yaw": 1.658333,
+      "scale": [
+        1.014499,
+        1.014499,
+        1.014499
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_06",
+      "position": [
+        28.6,
+        0.2189,
+        39.8
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_11",
+      "position": [
+        20.1,
+        39.79,
+        23.0
+      ],
+      "yaw": 3.141593,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_11",
+      "position": [
+        17.20965,
+        5.35,
+        23.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_11",
+      "position": [
+        22.38508,
+        -1.08,
+        28.8
+      ],
+      "yaw": 1.837734,
+      "scale": [
+        0.714692,
+        0.274987,
+        0.687054
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_11",
+      "position": [
+        25.09352,
+        -0.85557,
+        19.3
+      ],
+      "yaw": 1.295258,
+      "scale": [
+        0.734446,
+        0.734446,
+        0.734446
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_12",
+      "position": [
+        28.8,
+        39.79,
+        2.0
+      ],
+      "yaw": 4.712389,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_12",
+      "position": [
+        25.90965,
+        5.35,
+        2.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_07",
+      "position": [
+        24.89661,
+        8.5,
+        3.44524
+      ],
+      "yaw": 0.96,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_12",
+      "position": [
+        26.28513,
+        -0.04025,
+        12.9
+      ],
+      "yaw": 1.808862,
+      "scale": [
+        0.603149,
+        0.231217,
+        0.636843
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_12",
+      "position": [
+        25.13515,
+        -0.79274,
+        -1.7
+      ],
+      "yaw": 1.559724,
+      "scale": [
+        0.535235,
+        0.535235,
+        0.535235
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_07",
+      "position": [
+        25.15,
+        -0.94,
+        5.3
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_13",
+      "position": [
+        23.8,
+        39.79,
+        -19.0
+      ],
+      "yaw": 0.0,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_13",
+      "position": [
+        20.90965,
+        5.35,
+        -19.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_13",
+      "position": [
+        26.88642,
+        0.03574,
+        -13.2
+      ],
+      "yaw": 3.241766,
+      "scale": [
+        0.648869,
+        0.296341,
+        0.763154
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_13",
+      "position": [
+        24.54913,
+        -0.94902,
+        -22.7
+      ],
+      "yaw": 1.849407,
+      "scale": [
+        0.579944,
+        0.579944,
+        0.579944
+      ]
+    },
+    {
+      "nome": "capitel",
+      "asset": "capitel",
+      "encaixe": "PECA_capitel_14",
+      "position": [
+        15.2,
+        39.79,
+        -40.0
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.517492,
+        0.996667,
+        1.517492
+      ]
+    },
+    {
+      "nome": "relevo",
+      "asset": "relevo",
+      "encaixe": "PECA_relevo_14",
+      "position": [
+        12.30965,
+        5.35,
+        -40.0
+      ],
+      "yaw": -1.570796,
+      "scale": [
+        1.122884,
+        1.05,
+        0.27734
+      ]
+    },
+    {
+      "nome": "incensario",
+      "asset": "incensario",
+      "encaixe": "PECA_incensario_08",
+      "position": [
+        11.2948,
+        9.2,
+        -38.55265
+      ],
+      "yaw": 1.44,
+      "scale": [
+        1.55,
+        1.55,
+        1.55
+      ]
+    },
+    {
+      "nome": "estalagmites",
+      "asset": "estalagmites",
+      "encaixe": "PECA_estalagmites_14",
+      "position": [
+        24.54424,
+        0.20847,
+        -34.2
+      ],
+      "yaw": 4.950334,
+      "scale": [
+        0.870978,
+        0.533801,
+        1.038964
+      ]
+    },
+    {
+      "nome": "escombro",
+      "asset": "escombro",
+      "encaixe": "PECA_escombro_14",
+      "position": [
+        23.64293,
+        -0.79943,
+        -43.7
+      ],
+      "yaw": 1.504552,
+      "scale": [
+        0.933336,
+        0.933336,
+        0.933336
+      ]
+    },
+    {
+      "nome": "ossario",
+      "asset": "ossario",
+      "encaixe": "PECA_ossario_08",
+      "position": [
+        31.3,
+        0.66135,
+        -31.4
+      ],
+      "yaw": 1.570796,
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_18",
+      "position": [
+        8.87935,
+        0.049,
+        19.36097
+      ],
+      "yaw": 0.43,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_19",
+      "position": [
+        18.1499,
+        0.049,
+        11.14769
+      ],
+      "yaw": 1.02,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_13",
+      "position": [
+        20.1199,
+        0.068,
+        10.56769
+      ],
+      "yaw": 1.02,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_20",
+      "position": [
+        21.17312,
+        0.049,
+        -2.32142
+      ],
+      "yaw": 1.68,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_21",
+      "position": [
+        16.02464,
+        0.049,
+        -14.03214
+      ],
+      "yaw": 2.29,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "velas",
+      "asset": "velas",
+      "encaixe": "PECA_velas_14",
+      "position": [
+        17.99464,
+        0.068,
+        -14.61214
+      ],
+      "yaw": 2.29,
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_22",
+      "position": [
+        6.12328,
+        0.049,
+        -20.40087
+      ],
+      "yaw": 2.85,
+      "scale": [
+        0.8636,
+        0.8636,
+        0.8636
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_23",
+      "position": [
+        1.72,
+        9.134,
+        121.7
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.3128,
+        0.3128,
+        0.3128
+      ]
+    },
+    {
+      "nome": "braseiro",
+      "asset": "braseiro",
+      "encaixe": "PECA_braseiro_24",
+      "position": [
+        1.72,
+        4.173,
+        106.4
+      ],
+      "yaw": 0.0,
+      "scale": [
+        0.3128,
+        0.3128,
+        0.3128
+      ]
+    },
+    {
+      "nome": "altar",
+      "asset": "altar",
+      "encaixe": "PECA_altar_02",
+      "position": [
+        5.0,
+        2.24,
+        -36.80599
+      ],
+      "yaw": 0.21,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "poses_critico": [
+    {
+      "nome": "01-soleira",
+      "position": [
+        0.96,
+        1.93,
+        92.45
+      ],
+      "target": [
+        -0.8,
+        17.6,
+        13.5
+      ],
+      "fov": 61,
+      "hero": [
+        -0.92,
+        0.015,
+        86.4
+      ],
+      "hero_anim": "idle",
+      "boss_anim": "kneel_idle",
+      "boss": [
+        0.4,
+        0.025,
+        -7.7
+      ],
+      "boss_yaw": -1.73
+    },
+    {
+      "nome": "02-processao",
+      "position": [
+        1.36,
+        2.18,
+        56.2
+      ],
+      "target": [
+        -0.45,
+        15.8,
+        -39.8
+      ],
+      "fov": 51,
+      "hero": [
+        -1.1,
+        0.015,
+        50.2
+      ],
+      "hero_anim": "idle",
+      "boss_anim": "kneel_idle",
+      "boss": [
+        0.4,
+        0.025,
+        -7.7
+      ],
+      "boss_yaw": -1.73
+    },
+    {
+      "nome": "03-adoradores",
+      "position": [
+        2.26,
+        1.49,
+        72.95
+      ],
+      "target": [
+        8.7,
+        4.0,
+        66.3
+      ],
+      "fov": 60,
+      "hero": [
+        3.15,
+        0.015,
+        67.0
+      ],
+      "hero_anim": "idle",
+      "boss_anim": "kneel_idle",
+      "boss": [
+        0.4,
+        0.025,
+        -7.7
+      ],
+      "boss_yaw": -1.73
+    },
+    {
+      "nome": "04-arena",
+      "position": [
+        -4.45,
+        2.5,
+        23.8
+      ],
+      "target": [
+        1.0,
+        13.65,
+        -27.0
+      ],
+      "fov": 50,
+      "hero": [
+        -2.6,
+        0.015,
+        17.8
+      ],
+      "hero_anim": "idle",
+      "boss_anim": "kneel_idle",
+      "boss": [
+        0.4,
+        0.025,
+        -7.7
+      ],
+      "boss_yaw": -1.73
+    },
+    {
+      "nome": "05-abobada",
+      "position": [
+        4.4,
+        1.9,
+        -2.0
+      ],
+      "target": [
+        -4.0,
+        55.0,
+        -16.0
+      ],
+      "fov": 76,
+      "hero": [
+        4.2,
+        0.015,
+        -8.0
+      ],
+      "hero_anim": "idle",
+      "boss_anim": "kneel_idle",
+      "boss": [
+        0.4,
+        0.025,
+        -7.7
+      ],
+      "boss_yaw": -1.73
+    },
+    {
+      "nome": "06-espelho",
+      "position": [
+        -9.35,
+        -0.41,
+        66.2
+      ],
+      "target": [
+        -0.2,
+        11.0,
+        -22.3
+      ],
+      "fov": 60,
+      "hero": [
+        -2.8,
+        0.015,
+        56.0
+      ],
+      "hero_anim": "idle",
+      "boss_anim": "kneel_idle",
+      "boss": [
+        0.4,
+        0.025,
+        -7.7
+      ],
+      "boss_yaw": -1.73
+    }
+  ],
+  "percurso_60s": [
+    {
+      "t_s": 0,
+      "position": [
+        0.0,
+        10.268,
+        125.0
+      ]
+    },
+    {
+      "t_s": 6,
+      "position": [
+        0.0,
+        5.1,
+        109.0
+      ]
+    },
+    {
+      "t_s": 12,
+      "position": [
+        0.3,
+        0.05,
+        93.5
+      ]
+    },
+    {
+      "t_s": 20,
+      "position": [
+        -0.6,
+        0.04,
+        74.0
+      ]
+    },
+    {
+      "t_s": 29,
+      "position": [
+        0.8,
+        0.04,
+        53.0
+      ]
+    },
+    {
+      "t_s": 39,
+      "position": [
+        -0.3,
+        0.04,
+        32.0
+      ]
+    },
+    {
+      "t_s": 44,
+      "position": [
+        0.0,
+        0.03,
+        22.0
+      ]
+    },
+    {
+      "t_s": 51,
+      "position": [
+        1.0,
+        0.03,
+        11.0
+      ]
+    },
+    {
+      "t_s": 60,
+      "position": [
+        0.0,
+        0.03,
+        0.0
+      ]
+    }
+  ]
+}

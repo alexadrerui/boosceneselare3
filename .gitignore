@@ -1,0 +1,6 @@
+node_modules/
+dist/
+# renders, medições e pacotes do crítico (vários GB); só os scripts entram
+trabalho/*
+!trabalho/scripts/
+trabalho/scripts/__pycache__/

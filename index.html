@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Templo do Véu — cenário (Three.js r187)</title>
+<meta name="description" content="O cenário do Templo do Véu recriado em Three.js r187: nave de pedra sob uma abóbada de estrelas, braseiros, névoa e água. Explorável em primeira pessoa.">
+<meta name="theme-color" content="#07060a">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #e6dcc8;
+               font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+  #hud { position: fixed; left: 16px; bottom: 14px; color: #c9c2b4; font: 13px/1.45 Georgia, serif;
+         text-shadow: 0 1px 2px #000; pointer-events: none; opacity: .85; transition: opacity .6s; }
+  #hud.hidden { opacity: 0; }
+  #stats { position: fixed; right: 10px; top: 8px; color: #9fb; font: 12px monospace; white-space: pre;
+           text-shadow: 0 1px 2px #000; pointer-events: none; }
+
+  /* Tela de início: enquanto carrega o fundo é fechado; com a cena pronta ele abre e o
+     templo aparece ao vivo atrás do texto. */
+  #loading { position: fixed; inset: 0; z-index: 50; display: grid; grid-template-rows: 1fr auto; overflow-y: auto;
+             background: linear-gradient(90deg, rgba(7,6,10,.94) 0%, rgba(7,6,10,.85) 34%, rgba(7,6,10,.28) 72%, rgba(7,6,10,.5) 100%);
+             transition: opacity 1.1s ease, visibility 1.1s ease; }
+  #loading::before { content: ""; position: fixed; inset: 0; pointer-events: none;
+                     background: radial-gradient(ellipse at 30% 50%, #1a1510 0%, #07060a 75%); transition: opacity 1.8s ease; }
+  #loading.ready::before { opacity: 0; }
+  #loading.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+  .start { position: relative; align-self: center; width: min(560px, calc(100% - 48px));
+           margin-left: clamp(24px, 8vw, 128px); padding: 48px 0 24px; }
+  .eyebrow { margin: 0; font-size: .7rem; letter-spacing: .32em; text-transform: uppercase; color: #c39a64; }
+  .start h1 { margin: .9rem 0 0; font: 400 clamp(2rem, 4.8vw, 3.3rem)/1.12 Georgia, "Times New Roman", serif;
+              letter-spacing: .12em; text-transform: uppercase; color: #efe4cc; text-shadow: 0 0 28px rgba(224,150,80,.18); }
+  .lede { margin: 1.1rem 0 0; max-width: 46ch; font-size: .98rem; line-height: 1.6; color: #bdb29b; }
+  .guide { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1.2rem 2.4rem; margin-top: 2rem; padding-top: 1.5rem;
+           border-top: 1px solid rgba(214,190,150,.16); }
+  .guide h2 { margin: 0 0 .8rem; font-size: .66rem; font-weight: 600; letter-spacing: .28em; text-transform: uppercase; color: #8e8370; }
+  .guide ul { list-style: none; margin: 0; padding: 0; }
+  .guide li { display: flex; align-items: center; gap: .8rem; min-height: 1.9rem; margin-bottom: .45rem;
+              font-size: .86rem; line-height: 1.35; color: #d2c6ac; }
+  .guide .keys { display: flex; flex: none; gap: 3px; min-width: 2.4rem; }
+  .guide section:first-child .keys { min-width: 7.6rem; }
+  #loading kbd { min-width: 1.75rem; padding: .22rem .45rem; font: inherit; font-size: .7rem; line-height: 1.2; text-align: center;
+                 color: #efe4cc; background: rgba(195,154,100,.1); border: 1px solid rgba(214,190,150,.32); border-radius: 4px; }
+  /* barra de carregamento e botão ocupam o mesmo lugar: um some, o outro aparece */
+  .launch { display: grid; align-items: center; margin-top: 2.2rem; min-height: 3.4rem; }
+  .launch > * { grid-area: 1 / 1; transition: opacity .7s ease, visibility .7s ease; }
+  .launch .action { display: flex; align-items: center; gap: 1.1rem; opacity: 0; visibility: hidden; }
+  #loading.ready .status { opacity: 0; visibility: hidden; }
+  #loading.ready .action { opacity: 1; visibility: visible; }
+  #loading.hidden .action { visibility: hidden; }
+  .bar { position: relative; width: 100%; height: 2px; overflow: hidden; background: rgba(220,200,170,.15); }
+  .bar-fill { position: absolute; inset: 0 auto 0 0; width: 0%; background: #c39a64; transition: width .35s ease; }
+  #loading-text { margin: .9rem 0 0; font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: #8e8370; }
+  #start-btn { padding: .95rem 3rem; font: inherit; font-size: .82rem; font-weight: 600; letter-spacing: .36em; text-indent: .36em;
+               text-transform: uppercase; color: #17110b; background: #d8c19a; border: 1px solid #d8c19a; border-radius: 3px;
+               cursor: pointer; transition: background .2s ease, border-color .2s ease; }
+  #start-btn:hover, #start-btn:focus-visible { background: #f1dfbd; border-color: #f1dfbd; outline: none; }
+  #start-btn:focus-visible { box-shadow: 0 0 0 3px rgba(216,193,154,.3); }
+  .hint { font-size: .74rem; letter-spacing: .08em; color: #8e8370; }
+  .start-foot { position: relative; padding: 0 clamp(24px, 8vw, 128px) 22px; font-size: .68rem; line-height: 1.5;
+                letter-spacing: .05em; color: #7a705f; }
+  .start-foot a { color: #a88f6a; }
+  #loading:not(.hidden) ~ #stats { visibility: hidden; }
+  #loading.error #loading-text { color: #e08a6a; }
+  @media (max-width: 640px) {
+    #loading { background: rgba(7,6,10,.8); }
+    .start { padding-top: 32px; }
+    .guide { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div id="loading">
+  <main class="start">
+    <p class="eyebrow">Three.js r187 · WebGL 2</p>
+    <h1>Templo do Véu</h1>
+    <p class="lede">Uma nave de pedra esquecida sob uma abóbada de estrelas. Braseiros acesos entre os pilares, névoa rente ao chão e a água parada diante do trono. Ande por onde quiser.</p>
+    <div class="guide">
+      <section>
+        <h2>Explorar</h2>
+        <ul>
+          <li><span class="keys"><kbd>Mouse</kbd></span>Olhar em volta</li>
+          <li><span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>Andar</li>
+          <li><span class="keys"><kbd>Shift</kbd></span>Correr</li>
+          <li><span class="keys"><kbd>Espaço</kbd><kbd>C</kbd></span>Subir e descer</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Cena</h2>
+        <ul>
+          <li><span class="keys"><kbd>Esc</kbd></span>Soltar o mouse</li>
+          <li><span class="keys"><kbd>F</kbd></span>Medir o desempenho</li>
+        </ul>
+      </section>
+    </div>
+    <div class="launch">
+      <div class="status">
+        <div class="bar"><div class="bar-fill" id="bar-fill"></div></div>
+        <p id="loading-text">Descendo ao templo…</p>
+      </div>
+      <div class="action">
+        <button id="start-btn" type="button">Entrar</button>
+        <span class="hint">ou <kbd>Enter</kbd></span>
+      </div>
+    </div>
+  </main>
+  <footer class="start-foot">Cenário de <a href="https://github.com/viktorkav/templo-do-veu" target="_blank" rel="noopener">Templo do Véu</a>, de viktorkav, recriado em Three.js r187 sem as mecânicas de jogo.</footer>
+</div>
+<div id="hud" class="hidden">Clique para olhar com o mouse · W A S D andar · Shift correr · Espaço/C subir e descer · Esc solta o mouse · F mede o desempenho</div>
+<div id="stats"></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
