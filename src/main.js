@@ -106,7 +106,10 @@ async function main() {
       for (let i = 0; i < a.count; i++) { f[i * 2] = a.getX(i) * r[3] + r[1]; f[i * 2 + 1] = a.getY(i) * r[3] + r[2]; }
       o.geometry.setAttribute('uv1', new THREE.BufferAttribute(f, 2));
     }
-    const mk = `${src.uuid}|${hasColor}|${key ? 1 : 0}|${rim}`;
+    // Rocha_da_entrada: o lightmap dela vem claro no atlas, mas no Godot a parede sai escura, em faixas
+    // de sombra da luz principal; com o lightmap zerado ela bate com a referência (portal e fim da volta).
+    const lmOff = key === 'Rocha_da_entrada' && !params.has('entlm');
+    const mk = `${src.uuid}|${hasColor}|${key ? 1 : 0}|${rim}|${lmOff}`;
     let m = stoneShared.get(mk);
     if (!m) {
       m = makeStoneMaterial(shared, src, { ...extra, hasColor });
@@ -115,6 +118,7 @@ async function main() {
       m.uniforms.uRimOn.value = rim ? (isRock ? +(params.get('rimrock') ?? 0.45) : +(params.get('rimsat') ?? 0.3)) : 0;
       m.uniforms.uRimGain.value = isRock ? +(params.get('rockgain') ?? 2) : 1;
       if (isRock) m.uniforms.uLmGain.value *= +(params.get('rocklm') ?? 2);
+      if (lmOff) m.uniforms.uLmGain.value = 0;
       stoneShared.set(mk, m);
     }
     o.material = m;
@@ -152,7 +156,10 @@ async function main() {
       const seal = makeStoneMaterial(shared, { name: 'M_rocha', map: rock.uniforms.uBase.value, roughnessMap: rock.uniforms.uOrm.value,
         normalMap: rock.uniforms.uNormal.value, color: new THREE.Color(1, 1, 1), roughness: 1, metalness: 1 }, extra);
       seal.uniforms.uAlbedoScale.value = 0.52;
-      for (const [p, s] of [[[-4.4, 5.2, 95.55], [4.1, 13]], [[4.4, 5.2, 95.55], [4.1, 13]], [[0, 9, 95.55], [12.8, 7.2]]]) {
+      // Recuada e com polygonOffset: onde a rocha existe ela sempre ganha (sem z-fighting); a placa só fecha os vãos.
+      seal.polygonOffset = true; seal.polygonOffsetFactor = 2; seal.polygonOffsetUnits = 8;
+      const sz = 95.55 + +(params.get('sealz') ?? 0.12);
+      for (const [p, s] of [[[-4.4, 5.2, sz], [4.1, 13]], [[4.4, 5.2, sz], [4.1, 13]], [[0, 9, sz], [12.8, 7.2]]]) {
         const q = new THREE.Mesh(new THREE.PlaneGeometry(s[0], s[1]), seal);
         q.position.set(...p); q.rotation.y = PI;
         scene.add(q);
@@ -402,6 +409,7 @@ async function main() {
       // avança n passos fixos de 1/60 s e desenha o último
       routeStep(n = 1) { for (let i = 0; i < n; i++) stepRoute(); applyCamera(); frame(state.step / RATE); return state.step; },
       info() { return renderer.info.render; },
+      look(pos, target, fov = 64, t = 0) { camera.position.fromArray(pos); camera.up.set(0, 1, 0); camera.lookAt(new THREE.Vector3(...target)); camera.fov = fov; camera.updateProjectionMatrix(); camera.updateMatrixWorld(); frame(t); return true; },
       cam() { const d = camera.getWorldDirection(new THREE.Vector3()); return { pos: camera.position.toArray(), dir: d.toArray(), fov: camera.fov }; },
       geoStats() { const a = [...stoneCache.keys()]; return { n: a.length, semIndice: a.filter((o) => !o.geometry.index).length,
         trisSemIndice: a.filter((o) => !o.geometry.index).reduce((s, o) => s + o.geometry.attributes.position.count / 3, 0),
