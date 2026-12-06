@@ -16,6 +16,9 @@ const orthoCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
 // A posição é calculada com a mesma expressão invariante dos shaders principais.
 export const PREPASS_LAYER = 1;
 export const PREPASS_LAYER_2SIDED = 2;
+// Efeitos aditivos que já aplicam a própria névoa: desenhados depois da composição da névoa,
+// com teste de profundidade manual contra a profundidade da cena.
+export const LATE_FX_LAYER = 3;
 export const prepassMaterial = new THREE.ShaderMaterial({
   vertexShader: `invariant gl_Position;
 void main(){
@@ -36,6 +39,7 @@ prepassMaterial2.side = THREE.DoubleSide;
 
 export class Pipeline {
   constructor(renderer, shared, opts) {
+    this.lateDepth = { value: null }; this.lateRes = { value: new THREE.Vector2(1, 1) };
     this.r = renderer;
     this.shared = shared;
     this.opts = opts;
@@ -175,6 +179,8 @@ export class Pipeline {
 
   bindTargets() {
     if (!this.sceneRT) return;
+    this.lateDepth.value = this.sceneRT.depthTexture;
+    this.lateRes.value.set(this.w, this.h);
     this.depthDown.u.uDepth.value = this.sceneRT.depthTexture;
     this.depthDown.u.uSrcRes.value.set(this.w, this.h);
     this.volume.u.uDepth.value = this.volDepthRT.texture;
@@ -244,6 +250,15 @@ export class Pipeline {
     this.mark('composicao');
     this.composite.u.uNear.value = camera.near; this.composite.u.uFar.value = camera.far;
     this.run(this.composite, this.hdrRT);
+    if (this.lateFx) {
+      const mask = camera.layers.mask;
+      camera.layers.set(LATE_FX_LAYER);
+      r.setRenderTarget(this.hdrRT);
+      r.autoClear = false;
+      r.render(scene, camera);
+      r.autoClear = auto;
+      camera.layers.mask = mask;
+    }
     this.mark('brilho');
     // Brilho: limiar em 1/2, desce até 1/32, borra os níveis 3 e 5.
     const G = this.glow;

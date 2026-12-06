@@ -15,7 +15,7 @@ void main(){
 export const waterFragment = /* glsl */ `
 ${lightingPars}
 ${boxReflection}
-uniform sampler2D uWaves; uniform sampler2D uShore;
+uniform sampler2D uWaves; uniform sampler2D uShore; uniform float uReflGain;
 uniform vec4 uPillars[14];
 uniform vec3 uHearth[6];
 uniform vec3 uKeyFrom; uniform vec3 uKeyLight; uniform vec3 uFillFrom; uniform vec3 uFillLight;
@@ -130,7 +130,7 @@ void main(){
   vec3 image=mix(boxReflection(world,refl,blur),pil.rgb*1.65,pil.a);
   vec4 sh=bankMirror(world,refl);
   image=mix(image,sh.rgb*2.4,sh.a);
-  emission+=image*fresnel*1.55*mirror;
+  emission+=image*fresnel*1.55*uReflGain*mirror;
   // Luz direta sobre a água: o albedo quase negro só devolve um brilho especular fraco.
   Surf s; s.albedo=wAlb; s.rough=rough; s.metal=0.; s.spec=.32*mirror; s.n=n; s.v=eye; s.p=world;
   vec3 col=directLight(s,keyShadow(world,vec3(0.,1.,0.)))+emission;

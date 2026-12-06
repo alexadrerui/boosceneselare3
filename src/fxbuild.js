@@ -9,7 +9,7 @@ export function buildFires(scene, shared, hearths, turb, relief) {
   // Línguas de fogo: três cartões cruzados por braseiro aceso.
   const lit = hearths.filter((h) => h.vigour > 0);
   const flameMat = new THREE.ShaderMaterial({ vertexShader: S.flameVertex, fragmentShader: S.flameFragment,
-    uniforms: { uTime: T, uTurb: { value: turb }, uFogDensity: fog }, ...add });
+    uniforms: { uTime: T, uTurb: { value: turb }, uFogDensity: fog, uLateDepth: { value: null }, uLateRes: { value: new THREE.Vector2(1, 1) } }, ...add });
   const quad = new THREE.PlaneGeometry(1, 1);
   const flames = new THREE.InstancedMesh(quad, flameMat, lit.length * 3);
   const o = new THREE.Object3D();

@@ -3,7 +3,7 @@ import { makeShared, buildHearths, updateFires, buildSpots, skyTint } from './li
 import { loadJSON, loadGLB, loadTex, loadProbe, makeStoneMaterial, makeCeilingMaterial, makeWaterMaterial, buildStains } from './world.js';
 import { buildProps, updateProps } from './props.js';
 import { buildFires, buildWicks, shaftGeometry, buildShaftSlices, buildDust } from './fxbuild.js';
-import { Pipeline, PREPASS_LAYER, PREPASS_LAYER_2SIDED } from './pipeline.js';
+import { Pipeline, PREPASS_LAYER, PREPASS_LAYER_2SIDED, LATE_FX_LAYER } from './pipeline.js';
 import { buildArchLods, updateArchLods } from './lod.js';
 import { ROUTE_START, ROUTE_SECONDS, RATE, commandAt } from './route.js';
 import { GpuTimer } from './perf.js';
@@ -11,7 +11,7 @@ import { GpuTimer } from './perf.js';
 const params = new URLSearchParams(location.search);
 const MODE = params.get('mode') || 'play';
 // Pesos da luz na névoa, calibrados contra as referências (o Godot integra froxels; aqui é raymarch).
-const KK = +(params.get('kk') || 1.1), KF = +(params.get('kf') || 2.3), KS = +(params.get('ks') || 1); // play | capture | perf
+const KK = +(params.get('kk') || 1.1), KF = +(params.get('kf') || 1.6), KS = +(params.get('ks') || 1); // play | capture | perf
 const PI = Math.PI;
 
 const canvas = document.createElement('canvas');
@@ -86,7 +86,7 @@ async function main() {
     const lower = label.toLowerCase();
     const bounds = new THREE.Box3().setFromObject(o);
     // fog_disabled no original: o teto não escreve profundidade, a névoa o trata como céu.
-    if (lower.startsWith('teto_nebulosa')) { o.material = ceiling; o.renderOrder = 3; continue; }
+    if (lower.startsWith('teto_nebulosa')) { o.material = ceiling; o.renderOrder = +(params.get('tetoro') ?? -1); continue; }
     if (lower === 'agua' || lower.startsWith('agua_')) { water = o; continue; }
     if (lower.startsWith('pilar_') && pillars.length < 14) {
       const c = bounds.getCenter(new THREE.Vector3());
@@ -111,7 +111,10 @@ async function main() {
     if (!m) {
       m = makeStoneMaterial(shared, src, { ...extra, hasColor });
       m.uniforms.uHasLm.value = key ? 1 : 0;
-      m.uniforms.uRimOn.value = rim;
+      const isRock = /rocha/i.test(src.name || '');
+      m.uniforms.uRimOn.value = rim ? (isRock ? +(params.get('rimrock') ?? 0.45) : +(params.get('rimsat') ?? 0.3)) : 0;
+      m.uniforms.uRimGain.value = isRock ? +(params.get('rockgain') ?? 2) : 1;
+      if (isRock) m.uniforms.uLmGain.value *= +(params.get('rocklm') ?? 2);
       stoneShared.set(mk, m);
     }
     o.material = m;
@@ -143,7 +146,7 @@ async function main() {
   if (water) { water.material = waterMat; water.renderOrder = 1; }
 
   // Vedação da rocha atrás do portal (stage_render.seal_portal_backing).
-  {
+  if (!params.has('noseal')) {
     const rock = [...stoneCache.values()].find((m) => m.name.includes('rocha'));
     if (rock) {
       const seal = makeStoneMaterial(shared, { name: 'M_rocha', map: rock.uniforms.uBase.value, roughnessMap: rock.uniforms.uOrm.value,
@@ -242,6 +245,14 @@ async function main() {
   }
   progress(0.85, 'Espalhando a névoa…');
   pipe.buildPasses(vol);
+  // Chamas depois da névoa (ver LATE_FX_LAYER): senão a névoa do fundo as apaga em faixas.
+  if (!params.has('noLate')) {
+    pipe.lateFx = true;
+    fx.flames.layers.set(LATE_FX_LAYER);
+    fx.flames.material.uniforms.uLateDepth = pipe.lateDepth;
+    fx.flames.material.uniforms.uLateRes = pipe.lateRes;
+    fx.flames.material.depthTest = false;
+  }
   if (params.has('hide') && params.get('hide').includes('props')) for (const g of props) for (const lv of g.meshes) for (const im of lv) im.layers.disable(0);
   if (params.has('hide')) {
     const what = params.get('hide').split(',');
@@ -285,7 +296,9 @@ async function main() {
       if (!e) { vol.uFirePos.value[k].set(0, -1000, 0, 0.01); continue; }
       const en = (e.current ?? e.energy) * PI * KF;
       vol.uFirePos.value[k].set(e.lightPos.x, e.lightPos.y, e.lightPos.z, e.range);
-      vol.uFireCol.value[k].set(e.color.r * en, e.color.g * en, e.color.b * en, e.atten);
+      const fs = +(params.get('fsat') ?? 0.4), lum = 0.2126 * e.color.r + 0.7152 * e.color.g + 0.0722 * e.color.b;
+      const fc = (c) => (lum + (c - lum) * fs) * en;
+      vol.uFireCol.value[k].set(fc(e.color.r), fc(e.color.g), fc(e.color.b), e.atten);
     }
   }
 
@@ -382,11 +395,14 @@ async function main() {
   if (MODE === 'capture') {
     document.getElementById('hud').remove(); statsEl.remove(); loadingEl.remove();
     window.__api = {
-      pose(i, t = 0) { setPose(i); frame(t); return true; },
+      pose(i, t = 0) {
+        if (i >= 100) { resetRoute(); camera.fov = 64; camera.updateProjectionMatrix(); while (state.step < (i - 100) * RATE) stepRoute(); applyCamera(); frame(state.step / RATE); return true; }
+        setPose(i); frame(t); return true; },
       routeReset() { resetRoute(); camera.fov = 64; camera.updateProjectionMatrix(); applyCamera(); },
       // avança n passos fixos de 1/60 s e desenha o último
       routeStep(n = 1) { for (let i = 0; i < n; i++) stepRoute(); applyCamera(); frame(state.step / RATE); return state.step; },
       info() { return renderer.info.render; },
+      cam() { const d = camera.getWorldDirection(new THREE.Vector3()); return { pos: camera.position.toArray(), dir: d.toArray(), fov: camera.fov }; },
       geoStats() { const a = [...stoneCache.keys()]; return { n: a.length, semIndice: a.filter((o) => !o.geometry.index).length,
         trisSemIndice: a.filter((o) => !o.geometry.index).reduce((s, o) => s + o.geometry.attributes.position.count / 3, 0),
         trisIndice: a.filter((o) => o.geometry.index).reduce((s, o) => s + o.geometry.index.count / 3, 0),
@@ -450,12 +466,13 @@ async function main() {
         return [+out[Math.floor(out.length / 2)].toFixed(2), renderer.info.render.triangles, renderer.info.render.calls];
       },
       pickAll(i, pts) {
-        setPose(i); updateProps(props, camera);
+        if (i >= 100) this.pose(i); else setPose(i); updateProps(props, camera);
         const rc = new THREE.Raycaster();
         return pts.map(([x, y]) => {
           rc.setFromCamera(new THREE.Vector2(x * 2 - 1, 1 - y * 2), camera);
           const hit = rc.intersectObject(scene, true).find((h) => h.object.visible && h.object !== dome && h.object.isMesh);
-          return hit ? [hit.object.name, nodeName(hit.object), hit.object.material.name || hit.object.material.type, +hit.distance.toFixed(1)] : null;
+          const fn = hit && hit.face ? hit.face.normal.clone().transformDirection(hit.object.matrixWorld) : null;
+          return hit ? [hit.object.name, nodeName(hit.object), hit.object.material.name || hit.object.material.type, +hit.distance.toFixed(1), fn ? +fn.dot(rc.ray.direction).toFixed(2) : null, hit.object.material.side] : null;
         });
       },
       pick(i, pts) {

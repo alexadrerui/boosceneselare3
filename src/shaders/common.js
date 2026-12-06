@@ -16,7 +16,7 @@ uniform vec3 uKeyDir;      // direção PARA a luz principal (núcleo da galáxi
 uniform vec3 uKeyCol;      // cor linear × energia × PI
 uniform vec3 uRimDir;
 uniform vec3 uRimCol;
-uniform float uRimOn;      // luz de contorno só nas peças altas (camada 16 do original)
+uniform float uRimOn; uniform float uRimGain;      // luz de contorno só nas peças altas (camada 16 do original)
 uniform sampler2DShadow uShadow;
 uniform mat4 uShadowMat;
 uniform vec4 uFirePos[NFIRE];   // xyz, alcance
@@ -97,7 +97,8 @@ float omniAtten(float d, float range, float decay){
 // Luz direta de todas as fontes de tempo real.
 vec3 directLight(Surf s, float shadow){
   vec3 acc=brdf(s,uKeyDir,uKeyCol)*shadow;
-  if(uRimOn>0.5) acc+=brdf(s,uRimDir,uRimCol);
+  // uRimOn: 0 desliga; acima disso é a saturação do contorno (rocha azul de luar, alvenaria neutra).
+  if(uRimOn>0.01) acc+=brdf(s,uRimDir,mix(vec3(dot(uRimCol,vec3(.2126,.7152,.0722))),uRimCol,uRimOn)*uRimGain);
   for(int i=0;i<NFIRE;i++){
     vec4 fp=uFirePos[i];
     vec3 rel=fp.xyz-s.p;

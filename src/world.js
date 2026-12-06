@@ -71,7 +71,7 @@ export function makeStoneMaterial(shared, src, extra) {
       uMinRough: { value: p.uMinRough }, uShore: { value: p.uShore }, uFloorWear: { value: p.uFloorWear },
       uAlbedoScale: { value: p.uAlbedoScale }, uMicro: { value: p.uMicro },
       uNormalStrength: { value: src.normalScale ? src.normalScale.x : 1 },
-      uWaterline: { value: -0.72 }, uGiGain: { value: 1.75 }, uRimOn: { value: 0 }, uDbg: { value: +(new URLSearchParams(location.search).get('dbg') || 0) },
+      uWaterline: { value: -0.72 }, uGiGain: { value: 1.75 }, uRimOn: { value: 0 }, uRimGain: { value: 1 }, uDbg: { value: +(new URLSearchParams(location.search).get('dbg') || 0) },
     }),
     defines: extra.hasColor ? { HAS_COLOR: '' } : {},
   });
@@ -143,7 +143,7 @@ export function makeWaterMaterial(shared, waves, shore, pillars, sky, keyTint, f
   return new THREE.ShaderMaterial({
     vertexShader: waterVertex, fragmentShader: waterFragment,
     uniforms: sharedPlus(shared, {
-      uWaves: { value: waves }, uShore: { value: shore }, uPillars: { value: pil }, uHearth: { value: hearth },
+      uWaves: { value: waves }, uReflGain: { value: +(new URLSearchParams(location.search).get('wr') ?? 2) }, uShore: { value: shore }, uPillars: { value: pil }, uHearth: { value: hearth },
       uKeyFrom: { value: new THREE.Vector3(...sky.key_direction).normalize() },
       uKeyLight: { value: new THREE.Vector3(...sky.key_color_linear) },
       uFillFrom: { value: new THREE.Vector3(...sky.fill_direction).normalize() },

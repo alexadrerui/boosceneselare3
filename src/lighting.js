@@ -34,7 +34,9 @@ export function makeShared(sky) {
       // Light3D.light_color é sRGB no Godot: o renderizador converte para linear.
       uKeyCol: { value: keyTint.clone().convertSRGBToLinear().multiplyScalar(0.5 * PI) },
       uRimDir: { value: fillDir },
-      uRimCol: { value: fillTint.clone().convertSRGBToLinear().multiplyScalar(0.34 * PI) },
+      uRimCol: { value: (() => { const q = new URLSearchParams(location.search);
+        const c = skyTint(sky.fill_color_linear, +(q.get('rims') ?? 1)).convertSRGBToLinear();
+        return c.multiplyScalar(0.34 * PI * +(q.get('rimk') ?? 1.2)); })() },
       uShadow: { value: null },
       uShadowMat: { value: new THREE.Matrix4() },
       uFirePos: { value: firePos },

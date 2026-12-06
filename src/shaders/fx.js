@@ -20,9 +20,11 @@ void main(){
 `;
 export const flameFragment = /* glsl */ `
 uniform sampler2D uTurb; uniform float uTime;
+uniform sampler2D uLateDepth; uniform vec2 uLateRes;
 ${fogT}
 varying vec2 vUv; varying float vOffset; varying float vVigour; varying vec3 vWorld;
 void main(){
+  if(gl_FragCoord.z>texture(uLateDepth,gl_FragCoord.xy/uLateRes).r+1e-6) discard;
   vec2 p=vec2((vUv.x-.5)*2.,1.-vUv.y);
   float t=uTime*.78+vOffset;
   float y=p.y/vVigour;
@@ -34,6 +36,7 @@ void main(){
   float across=abs(p.x-sway);
   float body=mix(.66,.05,pow(clamp(y,0.,1.),.55));
   float fuel=1.-across/body;
+  // Como no original: o corpo afina e as pontas se partem em línguas separadas.
   fuel+=(fast-.5)*(.75+2.1*y)+(fine-.5)*(.25+.7*y);
   fuel-=y*.38+y*y*.50;
   float tongues=smoothstep(.02,.42,fuel)*smoothstep(0.,.07,p.y)*(1.-smoothstep(.82,1.,y));
