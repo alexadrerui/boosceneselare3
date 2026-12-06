@@ -20,4 +20,6 @@ Modos de página: `?mode=capture` (renders das poses e da volta, passo fixo de 1
 Na máquina alvo (RTX 3060), em 2560×1440, o alvo é tempo de GPU médio ≤ 11 ms e nenhum quadro acima de 16,7 ms.
 Última medição da volta de 60 s: média 8,33 ms, p99 9,67 ms e máximo 10,40 ms.
 
+Os modelos, texturas e dados de luz vêm do original, sob licença MIT (ver `LICENSE-templo-do-veu.txt`).
+
 `trabalho/scripts/` guarda os scripts de captura, comparação e medição usados na verificação.
