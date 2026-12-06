@@ -158,8 +158,9 @@ async function main() {
       seal.uniforms.uAlbedoScale.value = 0.52;
       // Recuada e com polygonOffset: onde a rocha existe ela sempre ganha (sem z-fighting); a placa só fecha os vãos.
       seal.polygonOffset = true; seal.polygonOffsetFactor = 2; seal.polygonOffsetUnits = 8;
+      // o lintel cobre o alto das laterais: fica 4 cm atrás delas para não disputarem a profundidade
       const sz = 95.55 + +(params.get('sealz') ?? 0.12);
-      for (const [p, s] of [[[-4.4, 5.2, sz], [4.1, 13]], [[4.4, 5.2, sz], [4.1, 13]], [[0, 9, sz], [12.8, 7.2]]]) {
+      for (const [p, s] of [[[-4.4, 5.2, sz], [4.1, 13]], [[4.4, 5.2, sz], [4.1, 13]], [[0, 9, sz + 0.04], [12.8, 7.2]]]) {
         const q = new THREE.Mesh(new THREE.PlaneGeometry(s[0], s[1]), seal);
         q.position.set(...p); q.rotation.y = PI;
         scene.add(q);
